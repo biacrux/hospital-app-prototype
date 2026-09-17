@@ -6,6 +6,53 @@ Sistema integrado de gestao hospitalar com tres modulos principais: **Medico**, 
 
 Este projeto implementa um sistema hospitalar completo desenvolvido em **React Native** com **Firebase** como backend. O sistema e organizado em tres modulos independentes mas integrados, cada um com suas proprias funcionalidades e niveis de acesso.
 
+# Sistema Hospitalar Completo
+
+Sistema integrado de gestão hospitalar com três módulos principais: **Médico**, **Paciente** e **Administrativo**.
+
+## Visão Geral do Projeto
+
+Este projeto implementa um sistema hospitalar completo desenvolvido em **React Native** com **Firebase** como backend. O sistema é organizado em três módulos independentes mas integrados, cada um com suas próprias funcionalidades e níveis de acesso.
+
+## Tecnologias utilizadas
+
+- Node.js
+- Expo
+- React Native
+- _(adiciona aqui outras bibliotecas/frameworks relevantes, ex: base de dados, navegação, etc.)_
+
+## Como inicializar o sistema
+
+### Pré-requisitos
+
+Ter o Node.js instalado (versão 18 ou superior — o Expo já não suporta versões mais antigas). Verifica com:
+node -v
+
+### Passos
+
+1. **Instalar o Node.js** — Faz o download em [nodejs.org](https://nodejs.org) e instala a versão LTS.
+2. **Abrir o projeto** — Abre a pasta do projeto no VS Code (ou no terminal, navega até à pasta com):
+    cd caminho/para/hospital-app-prototype
+
+3. **Instalar as dependências** — No terminal, dentro da pasta do projeto, corre:
+   npm install
+Isto vai instalar todos os pacotes de que o projeto depende (podem aparecer avisos amarelos "deprecated" — são normais e não impedem o funcionamento).
+
+4. **Iniciar o servidor de desenvolvimento** — Corre:
+   npx expo start
+   Vai aparecer um menu no terminal com várias opções para correr o projeto.
+   
+5. **Escolher onde correr a aplicação** — No menu que aparece, escolhe uma das opções:
+   - Pressiona `w` — abre no navegador (web)
+   - Pressiona `a` — abre num emulador Android (precisa do Android Studio configurado)
+   - Digitaliza o QR code com a app Expo Go no telemóvel — abre no telemóvel físico
+5. **Projeto em execução** — Depois de escolhida a opção, a aplicação abre automaticamente e o projeto fica a correr. Para parar, volta ao terminal e pressiona `Ctrl + C`.
+
+### Notas
+
+- Se for a primeira vez a correr no telemóvel, é preciso instalar a app Expo Go (disponível na Play Store / App Store).
+- Sempre que adicionares uma nova dependência ao projeto, corre `npm install` novamente antes de `npx expo start`.
+
 ### **Arquitetura Geral**
 ```
 Sistema Hospitalar/
